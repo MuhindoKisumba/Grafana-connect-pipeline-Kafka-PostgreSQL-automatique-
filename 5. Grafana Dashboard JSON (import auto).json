@@ -1,0 +1,23 @@
+{
+  "title": "Epidemiologie Dashboard",
+  "panels": [
+    {
+      "type": "graph",
+      "title": "Cas en temps réel",
+      "targets": [
+        {
+          "rawSql": "SELECT date, cas FROM cas_epidemio ORDER BY date"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Total Cas",
+      "targets": [
+        {
+          "rawSql": "SELECT SUM(cas) FROM cas_epidemio"
+        }
+      ]
+    }
+  ]
+}
